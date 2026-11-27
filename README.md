@@ -15,7 +15,7 @@
 
 ## What is this?
 
-A Python filter that turns a photo or a drawing into a sketch made only of short horizontal and vertical dashes. It imitates the drawing of Sonny's recurring dream in the film *I, Robot* (2004): a suspension bridge, a lone figure on a hill and a crowd of robots, all built from scanline-like dashes. It comes as a plug-in for GIMP and as standalone Python scripts.
+A GIMP 3 plug-in and Python filter that turns a photo or a drawing into a dashed halftone: a sketch made only of short horizontal and vertical dashes. It imitates the drawing of Sonny's recurring dream in the film *I, Robot* (2004): a suspension bridge, a lone figure on a hill and a crowd of robots, all built from scanline-like dashes.
 
 ![A black-and-white street photo of a figure walking past a church window, and the same scene redrawn with dashes](sonnys-dashtone/docs/images/example-photo-reykjavik.jpg)
 
