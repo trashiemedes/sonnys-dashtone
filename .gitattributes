@@ -1,0 +1,10 @@
+# Store text files with LF line endings, whatever the OS.
+* text=auto eol=lf
+
+# Images are binary: no line-ending conversion, no text diffs.
+*.jpg  binary
+*.jpeg binary
+*.JPG  binary
+*.JPEG binary
+*.png  binary
+*.PNG  binary

@@ -1,0 +1,4 @@
+{
+  "description": "Options used for the v2_nosmooth outputs: v2 with smoothing off, to test whether smoothing erases fine pencil lines. That set covered the pencil drawings only; run it with --only _pencil",
+  "args": ["--algorithm", "v2", "--smooth", "0"]
+}

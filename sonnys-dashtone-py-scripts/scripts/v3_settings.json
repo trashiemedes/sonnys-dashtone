@@ -1,0 +1,32 @@
+{
+  "description": "Per-image filter options used for the v3 outputs. Each rule matches filename substrings (case-insensitive). Every matching rule applies, in order; when two rules set the same option, the later one wins.",
+  "args": ["--algorithm", "v3"],
+  "rules": [
+    {
+      "match": ["_pencil", "_ink-crowd"],
+      "args": ["--smooth", "0"],
+      "note": "Drawings: smoothing erases some fine pencil detail, and scans have no photo texture to remove."
+    },
+    {
+      "match": ["_pencil-crowd_", "_ink-crowd_"],
+      "args": ["--flat-cap", "1"],
+      "note": "Crowd drawings: dark-area fix off."
+    },
+    {
+      "match": ["Faces_in_a_crowd"],
+      "args": ["--trim", "0.04,0.06,0.04,0.05"],
+      "note": "The trims below crop mounts, sheet edges and captions from the scans."
+    },
+    {"match": ["Middeleeuwse_processie"], "args": ["--trim", "0.02"]},
+    {"match": ["Barricade"], "args": ["--trim", "0.025"]},
+    {"match": ["Burial_of_Adam"], "args": ["--trim", "0.02"]},
+    {
+      "match": ["Procession_for_the_execution"],
+      "args": ["--trim", "0.02,0.06,0.02,0.06", "--width", "2800"],
+      "note": "Wide panorama with tiny figures: double width so they keep enough pixels."
+    },
+    {"match": ["Willem_V"], "args": ["--trim", "0.045,0.045,0.045,0.075"]},
+    {"match": ["Christus_voedt"], "args": ["--trim", "0.065,0.09,0.05,0.07"]},
+    {"match": ["knielende_vrouw"], "args": ["--trim", "0.07,0.1,0.09,0.08"]}
+  ]
+}

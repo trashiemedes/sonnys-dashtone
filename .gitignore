@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Folders that are filled when you use the project. The repository keeps only
+# their .gitkeep file (and, for the test images, the list to download them from).
+
+# Test images: download them with "python scripts/fetch_cc_images.py restore".
+sonnys-dashtone-py-scripts/cc_images/*
+!sonnys-dashtone-py-scripts/cc_images/manifest.json
+!sonnys-dashtone-py-scripts/cc_images/CREDITS.md
+!sonnys-dashtone-py-scripts/cc_images/licenses/
+
+# Filter output and comparison sheets.
+sonnys-dashtone-py-scripts/cc_images_filtered/*
+!sonnys-dashtone-py-scripts/cc_images_filtered/.gitkeep
+
+# Plug-in release builds.
+sonnys-dashtone/dist/*
+!sonnys-dashtone/dist/.gitkeep

@@ -1,0 +1,4 @@
+{
+  "description": "Options used for the v2 outputs: smoothing, long-outline filter and dark-background fix, all with their default settings on every image (photos and drawings alike).",
+  "args": ["--algorithm", "v2"]
+}

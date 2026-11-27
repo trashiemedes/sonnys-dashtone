@@ -1,0 +1,4 @@
+{
+  "description": "Options used for the v1 outputs: the first prototype, run with the same options on every image. The v1 set covered the 21 photos only.",
+  "args": ["--algorithm", "v1"]
+}
